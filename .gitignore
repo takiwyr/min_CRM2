@@ -1,0 +1,51 @@
+# Dependencies
+node_modules/
+
+# Build output
+.next/
+out/
+build/
+dist/
+
+# Env files
+.env
+.env.local
+.env.production
+.env.development
+.env*.local
+
+# Database / volumes
+db_data/
+
+# Logs
+*.log
+install.log
+lint.log
+prisma-gen.log
+
+# OS / IDE
+.DS_Store
+.vscode/
+.idea/
+
+# Next.js / tooling
+next-env.d.ts
+.vercel
+.turbo
+
+# Test artifacts
+screenshots/
+test-screenshots/
+coverage/
+playwright-report/
+test-results/
+
+# TypeScript build cache
+*.tsbuildinfo
+
+# Misc
+skill.txt
+
+# Claude Code local-only
+.claude/settings.local.json
+.claude/scheduled_tasks.lock
